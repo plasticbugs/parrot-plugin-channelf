@@ -1,0 +1,16 @@
+# The Channel F for tools/mame-compare: MAME 0.288's channelf, its F8's
+# registers and 64-byte scratchpad each frame. The video RAM and the
+# cartridge's RAM aren't shares: vram.lua writes them (VRAM_OUT).
+system channelf
+magic CHNF
+frames 1800
+pixevery 30
+fps 60
+screen :screen
+regs "f8" :maincpu PC0:2 PC1:2 DC0:2 DC1:2 W:1 A:1 IS:1
+share "scratchpad" :maincpu:regs 0 63
+input time :PANEL 01
+input hold :PANEL 02
+input mode :PANEL 04
+input start :PANEL 08
+# the hand controllers by their ports in the script: ":RIGHT_C 80" pushes player 1 down
