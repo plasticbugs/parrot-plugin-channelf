@@ -1,6 +1,6 @@
 # Channel F
 
-Plays Channel F games, and the console's own Hockey and Tennis, on the ColecoVision.
+Plays Channel F games, and the Hockey and Tennis games built into the Channel F, on the ColecoVision.
 
 ## Controls
 
@@ -19,7 +19,7 @@ The console's controller 1 is player 1's hand controller (the right one), and co
 
 - The Channel F's BIOS, its two 1K halves, in `/BIOS` as `sl31253.bin` and `sl31254.bin`. They're found by their contents, so MAME's `channelf.zip` or No-Intro's BIOS zips in `/BIOS` work too. The menu asks for them if they aren't there.
 - Games go in `/Channel F`: `.bin`, `.chf`, or No-Intro's `.zip`. Press A on one to play it.
-- Started on its own (from SYSTEMS on Home), it runs the console's own games.
+- Started with no game picked (from SYSTEMS on Home), it runs the games built into the Channel F.
 - For game pads, you need a powered USB hub between them and the cart, because the cart can't power them.
 - It doesn't play the 256K multi-cartridges, and its BIOS is the American one (no Luxor or SABA BIOS).
 
