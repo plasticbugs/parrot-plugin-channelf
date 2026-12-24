@@ -40,7 +40,7 @@ cvcart_features(channel_f PADS CARD)
 
 # The plugin (docs/plugin-rules.md): the ID is yours for good; the version
 # is the release's tag without its v.
-cvcart_plugin(channel_f ID parrotcart.channelf NAME "Channel F" VERSION 0.1.0 BY "Parrot Cart"
+cvcart_plugin(channel_f ID parrotcart.channelf NAME "Channel F" VERSION 0.1.1 BY "Parrot Cart"
               ICON src/icon.txt README CART-README.md FILE CHANF.CVP
               HOME "/Channel F" OPENS .chf .bin .zip FILE_ICON src/file_icon.txt
               USES standalone
